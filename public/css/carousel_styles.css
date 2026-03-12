@@ -1,0 +1,117 @@
+.carousel {
+    background-color: #f8f9fa;
+    overflow: hidden;
+}
+
+.carousel-content {
+    padding: 4rem 0;
+}
+
+.carousel-item {
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+}
+
+.carousel .display-4 {
+    font-size: 2.5rem;
+    color: #1a3b5d;
+    margin-bottom: 0.5rem;
+}
+
+.carousel .h1 {
+    color: #333;
+    font-weight: 700;
+}
+
+.carousel .lead {
+    color: #666;
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.carousel .btn-lg {
+    padding: 1rem 2.5rem;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.carousel img {
+    max-height: 500px;
+    object-fit: contain;
+}
+
+.rating .badge {
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+}
+
+.rating .fas {
+    color: #ffd700;
+    margin-right: 2px;
+}
+
+@media (max-width: 992px) {
+    .carousel-content {
+        padding: 2rem 0;
+    }
+    
+    .carousel-item {
+        min-height: auto;
+        text-align: center;
+    }
+    
+    .carousel img {
+        margin-top: 2rem;
+        max-height: 300px;
+    }
+}
+
+.carousel-caption-custom {
+    background-color: rgba(255, 255, 255, 0.9);
+    border-left: 4px solid var(--bs-primary);
+}
+
+.price-tag .badge {
+    font-size: 1rem;
+    padding: 0.5rem 1rem;
+}
+
+.text-decoration-line-through {
+    font-size: 1.25rem;
+    color: #6c757d;
+}
+.carousel-caption-custom {
+    background-color: rgba(255, 255, 255, 0.9);
+    border-left: 4px solid var(--bs-primary);
+}
+
+.price-tag .badge {
+    font-size: 1rem;
+    padding: 0.5rem 1rem;
+}
+
+.text-decoration-line-through {
+    font-size: 1.25rem;
+    color: #6c757d;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    filter: invert(1) grayscale(100%) brightness(200%);
+    background-color: transparent;
+    border-radius: 50%;
+    padding: 1.5rem;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+    width: 5%;
+    opacity: 1;
+}
+
+.carousel-control-prev:hover,
+.carousel-control-next:hover {
+    opacity: 0.8;
+}

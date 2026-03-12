@@ -1,0 +1,49 @@
+/* Estilos del calendario */
+.fc {
+    max-width: 100%;
+    background: white;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.fc .fc-toolbar-title {
+    font-size: 1.5em;
+    color: var(--primary-color);
+}
+
+.fc .fc-button-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.fc .fc-button-primary:hover {
+    background-color: var(--accent-color);
+    border-color: var(--accent-color);
+}
+
+.fc-event {
+    cursor: pointer;
+    padding: 2px 5px;
+}
+
+.fc-event:hover {
+    opacity: 0.9;
+}
+
+/* Estilos del formulario */
+.form-control:focus, .form-select:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 0.2rem rgba(26, 59, 93, 0.25);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .fc .fc-toolbar {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .fc .fc-toolbar-title {
+        font-size: 1.2em;
+    }
+}

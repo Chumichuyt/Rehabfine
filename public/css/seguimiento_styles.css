@@ -1,0 +1,45 @@
+/* Estilos para las tarjetas de ejercicios */
+.exercise-card {
+    transition: transform 0.2s ease;
+}
+
+.exercise-card:hover {
+    transform: translateY(-5px);
+}
+
+.exercise-card img {
+    max-height: 200px;
+    object-fit: cover;
+}
+
+/* Estilos para el progreso */
+.progress {
+    height: 10px;
+    border-radius: 5px;
+}
+
+/* Estilos para el registro de dolor */
+.form-range::-webkit-slider-thumb {
+    background: var(--primary-color);
+}
+
+.form-range::-moz-range-thumb {
+    background: var(--primary-color);
+}
+
+/* Estilos para los checkboxes */
+.form-check-input:checked {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .exercise-card .row {
+        flex-direction: column;
+    }
+    
+    .exercise-card img {
+        margin-bottom: 1rem;
+    }
+}

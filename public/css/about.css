@@ -1,0 +1,68 @@
+.team-card {
+    transition: transform 0.3s ease;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.team-card .card-img-top {
+    width: 100%;
+    height: 300px; /* Reducido de 400px a 300px */
+    object-fit: contain; /* Cambiado de cover a contain */
+    object-position: center;
+    padding: 1rem; /* Agregado padding para dar espacio */
+    background-color: #f8f9fa; /* Fondo suave para la imagen */
+}
+
+.team-card:hover {
+    transform: translateY(-5px);
+}
+
+.team-card .card-body {
+    padding: 2rem;
+}
+
+.team-card ul {
+    list-style-type: circle !important;
+    padding-left: 20px;
+    text-align: left;
+}
+
+.team-card ul li {
+    margin-bottom: 0.5rem;
+    color: #666;
+}
+
+.clinic-card {
+    transition: transform 0.3s ease;
+}
+
+.clinic-card:hover {
+    transform: translateY(-5px);
+}
+
+.clinic-info {
+    font-size: 1.1rem;
+}
+
+.clinic-info i {
+    width: 20px;
+}
+
+.clinic-info a {
+    color: #333;
+}
+
+.clinic-info a:hover {
+    color: var(--bs-primary);
+}
+
+
+.map-container {
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.map-container iframe {
+    display: block;
+}

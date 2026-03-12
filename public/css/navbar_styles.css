@@ -1,0 +1,201 @@
+:root {
+    --primary-color: #1a3b5d;
+    --secondary-color: #ffffff;
+    --accent-color: #3498db;
+    --text-color: #333333;
+}
+
+/* Estilos de la barra de navegación */
+.navbar {
+    background: rgba(44, 123, 189, 0.95);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    padding: 1.2rem 0;
+    transition: all 0.3s ease;
+    position: relative;
+    z-index: 1000;
+}
+
+/* Alineación de elementos en la barra de navegación */
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar-collapse {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.navbar-nav {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.navbar-brand img {
+    height: 65px;
+    transition: all 0.3s ease;
+}
+
+.navbar-nav .nav-link {
+    color: white;
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    margin: 0 0.2rem;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+    background: rgba(46, 125, 50, 0.1);
+    transform: translateY(-2px);
+    color: #2E7D32 !important;
+}
+
+.navbar-nav .nav-link.active {
+    background: #1B4F72;
+    color: white;
+}
+
+.navbar-toggler {
+    border: none;
+    padding: 0.5rem;
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(255, 255, 255, 1)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+.user-actions {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.btn-login {
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+    padding: 0.5rem 1.5rem;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+}
+
+.btn-login:hover {
+    background: white;
+    color: #2C7BBD;
+}
+
+.cart-icon {
+    position: relative;
+    color: white;
+    font-size: 1.2rem;
+}
+
+.cart-count {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    background: #1B4F72;
+    color: white;
+    border-radius: 50%;
+    padding: 0.2rem 0.5rem;
+    font-size: 0.75rem;
+    font-weight: bold;
+}
+
+@media (max-width: 991.98px) {
+    .navbar-collapse {
+        background: rgba(44, 123, 189, 0.98);
+        padding: 1rem;
+        border-radius: 10px;
+        margin-top: 1rem;
+    }
+
+    .user-actions {
+        margin-top: 1rem;
+        justify-content: center;
+    }
+}
+.logo{
+    width: 100px;
+    height: 100px;
+}
+.navbar-logo {
+    height: 65px;
+    width: auto;
+    margin-right: 12px;
+}
+
+.navbar-dark .navbar-nav .nav-link {
+    color: var(--secondary-color);
+}
+
+.navbar-dark .navbar-nav .nav-link:hover {
+    color: #2E7D32;
+}
+
+/* Estilo para el texto del brand */
+.navbar-brand {
+    font-size: 1.6rem; /* Texto más grande */
+    font-weight: 600; /* Más negrita */
+    letter-spacing: 0.5px; /* Mejor espaciado entre letras */
+}
+
+/* Estilos para el dropdown */
+.dropdown-menu {
+    background: rgba(44, 123, 189, 0.98);
+    border: none;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    min-width: 200px;
+    margin-top: 0.5rem;
+    z-index: 1001;
+    position: absolute;
+    display: none;
+}
+
+.dropdown-menu.show {
+    display: block;
+}
+
+.dropdown-item {
+    color: white;
+    padding: 0.7rem 1.5rem;
+    transition: all 0.3s ease;
+}
+
+.dropdown-item:hover {
+    background: rgba(46, 125, 50, 0.1);
+    color: #2E7D32;
+}
+
+.dropdown-divider {
+    border-color: rgba(255,255,255,0.1);
+    margin: 0.5rem 0;
+}
+
+/* Asegurar que el dropdown no se corte */
+.navbar {
+    position: relative;
+    z-index: 1000;
+}
+
+.nav-item.dropdown {
+    position: relative;
+}
+
+/* Ajustes específicos para el dropdown del usuario */
+#userDropdown {
+    cursor: pointer;
+}
+
+#userDropdown + .dropdown-menu {
+    right: 0;
+    left: auto;
+}

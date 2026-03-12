@@ -1,0 +1,63 @@
+:root {
+    --primary-color: #1a3b5d;
+    --secondary-color: #ffffff;
+    --accent-color: #3498db;
+    --hover-color: #2E7D32;
+    --text-color: #333333;
+}
+
+.carousel-item {
+    background-color: #f8f9fa;
+}
+
+.carousel-caption {
+    bottom: 50%;
+    transform: translateY(50%);
+    width: auto;
+    left: 50%;
+    transform: translate(-50%, 50%);
+    max-width: 600px;
+}
+
+.carousel-content {
+    padding: 50px 0;
+}
+
+@media (max-width: 768px) {
+    .carousel-item {
+        height: auto;
+        min-height: 400px;
+    }
+    
+    .carousel-caption {
+        position: relative;
+        transform: none;
+        left: auto;
+        right: auto;
+        bottom: auto;
+        padding: 20px;
+        background: rgba(0,0,0,0.7);
+    }
+}
+
+/* Estilos generales para enlaces */
+a {
+    color: var(--primary-color);
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--hover-color);
+    text-decoration: none;
+}
+
+/* Estilos para botones */
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.btn-primary:hover {
+    background-color: var(--hover-color);
+    border-color: var(--hover-color);
+}

@@ -1,0 +1,30 @@
+/* Estilos para el formulario de citas */
+.contact-form input[type="date"] {
+    cursor: pointer;
+}
+
+.contact-form .form-select {
+    cursor: pointer;
+    transition: border-color 0.15s ease-in-out;
+}
+
+.contact-form .form-select:hover {
+    border-color: var(--bs-primary);
+}
+
+.contact-form .form-label {
+    font-weight: 500;
+    color: #495057;
+}
+
+/* Personalización del calendario nativo */
+input[type="date"]::-webkit-calendar-picker-indicator {
+    cursor: pointer;
+    padding: 5px;
+    margin-right: 5px;
+    opacity: 0.7;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator:hover {
+    opacity: 1;
+}

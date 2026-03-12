@@ -1,0 +1,91 @@
+.about-hero {
+    background-color: var(--secondary-color);
+}
+
+/* Timeline styles */
+.timeline {
+    position: relative;
+    padding: 2rem 0;
+}
+
+.timeline-item {
+    position: relative;
+    padding-left: 3rem;
+    margin-bottom: 2rem;
+}
+
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 2px;
+    background-color: var(--primary-color);
+}
+
+.year {
+    position: absolute;
+    left: -1rem;
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+/* Value cards */
+.value-card {
+    padding: 2rem;
+    background-color: var(--secondary-color);
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.value-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--hover-color);
+    box-shadow: 0 4px 8px rgba(46, 125, 50, 0.2);
+}
+
+/* Team cards */
+.team-card {
+    border: none;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.team-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--hover-color);
+    box-shadow: 0 4px 8px rgba(46, 125, 50, 0.2);
+}
+
+.team-card img {
+    height: 300px;
+    object-fit: cover;
+}
+
+.team-card .card-body {
+    padding: 1.5rem;
+}
+
+.team-card .card-body a:hover {
+    color: var(--hover-color);
+}
+
+.text-muted {
+    color: #6c757d;
+}
+
+@media (max-width: 768px) {
+    .timeline-item {
+        padding-left: 2rem;
+    }
+    
+    .year {
+        font-size: 0.9rem;
+        padding: 0.3rem 0.8rem;
+    }
+}
